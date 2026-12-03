@@ -142,7 +142,6 @@ In DVE:
 ●	Confirm that Q resets to 4'b0000 immediately whenever rst = 1, independent of clk.
 
 The waveform should agree with the operation table.
-<img width="1037" height="553" alt="Screenshot 2026-12-03 210753" src="https://github.com/user-attachments/assets/8cea2440-306b-4ea6-bb2d-3b3aaf58cbe1" />
 
 ## Expected Result
 
